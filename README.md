@@ -19,3 +19,6 @@ Used DAX to create KPIs and calculated measures
 Focused on clean design and user-friendly navigation
 
 This project helped me strengthen my Power BI skills and understand how data can be turned into meaningful business insights through visualization and storytelling.
+
+link for the power bi dashboar:
+https://app.powerbi.com/view?r=eyJrIjoiNjZiZGRmMDktOGZlOS00ZDA4LWJkNDktNGNhNmVlOTMzNTBkIiwidCI6IjJlNDY5NDhhLTZiNjAtNGMxOC04YWY4LWQ5MDIyMmUxNWM3YiIsImMiOjN9
